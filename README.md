@@ -257,24 +257,6 @@ npm test
 
 The integration tests use the demo database and modify existing wallet balances.
 
-## Scalability Design
-
-### Supporting 10 Million Users and 2,000 Payments per Second
-
-The following architectural improvements are proposed for a production-scale system:
-
-1. **Horizontal Scaling:** Deploy multiple stateless backend instances behind a load balancer to distribute incoming requests and improve availability.
-
-2. **Database Optimization:** Replace SQLite with PostgreSQL, implement connection pooling, database indexing and transaction history partitioning. Use read replicas for suitable read operations.
-
-3. **Transaction Consistency:** Use ACID transactions, row-level locking in a consistent order and atomic conditional balance updates to ensure safe concurrent payment processing.
-
-4. **Distributed Idempotency:** Maintain persistent unique idempotency keys in the database to prevent duplicate payments across multiple application instances.
-
-5. **Financial Ledger:** Introduce an immutable double-entry ledger, audit trails and reconciliation mechanisms to maintain financial accuracy and transaction traceability.
-
-6. **Asynchronous Processing and Monitoring:** Use message queues for non-critical operations such as notifications. Implement centralized logging, performance monitoring and load testing to identify bottlenecks and validate throughput.
-
 ## Design Decisions
 
 - SQLite was selected for lightweight setup and local development.
