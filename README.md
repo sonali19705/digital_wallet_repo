@@ -19,7 +19,7 @@ The system focuses on reliable payment processing, transaction consistency, idem
 ## Application Preview
 
 <p align="center">
-  <img src="./dashboard.png" alt="Digital Wallet Dashboard" width="650">
+  <img src="./dashboard.png" alt="Digital Wallet Dashboard" width="650" height = "500">
 </p>
 
 
