@@ -16,6 +16,11 @@ The system focuses on reliable payment processing, transaction consistency, idem
 - Persistent database storage.
 - Responsive and user-friendly dashboard.
 
+## Application Preview
+
+![Digital Wallet Dashboard](./dashboard.png)
+
+
 ## Technology Stack
 
 | Component | Technology |
