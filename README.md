@@ -18,7 +18,9 @@ The system focuses on reliable payment processing, transaction consistency, idem
 
 ## Application Preview
 
-![Digital Wallet Dashboard](./dashboard.png)
+<p align="center">
+  <img src="./dashboard.png" alt="Digital Wallet Dashboard" width="650">
+</p>
 
 
 ## Technology Stack
